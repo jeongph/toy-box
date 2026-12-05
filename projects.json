@@ -1,6 +1,16 @@
 {
   "active": [
     {
+      "name": "오십음",
+      "description": "일본어를 처음 배우는 사람을 위한 글자 암기 연습장. 표, 카드, 퀴즈로 외웁니다.",
+      "url": "https://jeongph.github.io/gojuon/",
+      "tags": ["일본어", "글자 암기"],
+      "platform": "Web",
+      "icon": "🎌",
+      "color": "#6CB4EE",
+      "ogImage": "https://jeongph.github.io/gojuon/og-image.png"
+    },
+    {
       "name": "ChatGPT Viewer",
       "description": "ChatGPT 대화 내역을 보기 좋게 시각화하는 뷰어.",
       "url": "https://chatgpt-viewer.jeongph.dev/",
@@ -59,16 +69,6 @@
       "icon": "🎂",
       "color": "#FF9BD2",
       "ogImage": "https://global-age-calculator.jeongph.dev/og-image.png"
-    },
-    {
-      "name": "오십음",
-      "description": "일본어를 처음 배우는 사람을 위한 글자 암기 연습장. 표, 카드, 퀴즈로 외웁니다.",
-      "url": "https://jeongph.github.io/gojuon/",
-      "tags": ["일본어", "글자 암기"],
-      "platform": "Web",
-      "icon": "🎌",
-      "color": "#6CB4EE",
-      "ogImage": "https://jeongph.github.io/gojuon/og-image.png"
     }
   ],
   "graveyard": []
