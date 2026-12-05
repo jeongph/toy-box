@@ -39,7 +39,8 @@
   }
 
   // --- Card Rendering ---
-  const DEFAULT_OG_IMAGE = 'og-image.png';
+  // 프로젝트 이미지도 대부분 이름이 og-image.png라서, 폴백 여부는 파일 이름이 아니라 절대 URL로 비교한다
+  const DEFAULT_OG_IMAGE = new URL('og-image.png', document.baseURI).href;
 
   function createActiveCard(project) {
     const a = document.createElement('a');
@@ -57,7 +58,7 @@
     img.alt = project.name;
     img.loading = 'lazy';
     img.onerror = () => {
-      if (!img.src.endsWith(DEFAULT_OG_IMAGE)) {
+      if (img.src !== DEFAULT_OG_IMAGE) {
         img.src = DEFAULT_OG_IMAGE;
       }
     };
