@@ -1,26 +1,6 @@
 {
   "active": [
     {
-      "name": "Fond",
-      "description": "좋아하는 일에 시간을 쓰세요.",
-      "url": "https://fond.today",
-      "tags": ["시간관리", "생산성"],
-      "platform": "PWA",
-      "icon": "⏱️",
-      "color": "#4ECDC4",
-      "ogImage": "https://fond.today/og-image.png"
-    },
-    {
-      "name": "Vinnector",
-      "description": "크리에이터와 편집자를 매칭하는 플랫폼.",
-      "url": "https://vinnector.jeongph.dev",
-      "tags": ["매칭", "크리에이터"],
-      "platform": "Web",
-      "icon": "🎬",
-      "color": "#6CB4EE",
-      "ogImage": "https://vinnector.jeongph.dev/og-image.png"
-    },
-    {
       "name": "ChatGPT Viewer",
       "description": "ChatGPT 대화 내역을 보기 좋게 시각화하는 뷰어.",
       "url": "https://chatgpt-viewer.jeongph.dev/",
