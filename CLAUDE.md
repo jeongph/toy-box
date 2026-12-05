@@ -52,7 +52,8 @@
     "tags": ["string"],
     "platform": "Web | PWA | App",
     "icon": "emoji",
-    "color": "#XXXXXX"
+    "color": "#XXXXXX",
+    "ogImage": "string (optional)"
   }],
   "graveyard": [{
     "name": "string",
@@ -66,6 +67,8 @@
   }]
 }
 ```
+
+- `ogImage`: 카드 상단 배너로 쓰는 이미지의 절대 URL. 보통 각 프로젝트가 배포하는 1200x630 `og-image.png`를 가리킨다. 없거나 로드에 실패하면 toy-box의 `og-image.png`를 쓴다. 카드는 이미지를 8:5로 잘라(좌우 약 96px) 오른쪽 위에 `platform` 배지를 얹으므로, 이미지의 핵심 내용은 가로 150~1050px 안에 두고 오른쪽 위(x 850 이상, y 170 미만)는 비워 둔다.
 
 ## 개발 워크플로우
 
