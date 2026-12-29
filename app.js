@@ -25,8 +25,16 @@
 
   // --- Data ---
   async function loadProjects() {
-    const response = await fetch('projects.json');
-    data = await response.json();
+    try {
+      const response = await fetch('projects.json');
+      if (!response.ok) throw new Error(`projects.json ${response.status}`);
+      data = await response.json();
+    } catch (error) {
+      console.error('Failed to load projects:', error);
+      cardGrid.textContent = '';
+      cardGrid.appendChild(el('p', 'empty-state', '목록을 불러오지 못했어요. 잠시 뒤 새로고침해 주세요.'));
+      return;
+    }
     renderCards(data.active);
   }
 
@@ -139,6 +147,7 @@
   }
 
   function applySort(sortType) {
+    if (!data) return;
     currentSort = sortType;
     document.querySelectorAll('.sort-btn').forEach((btn) => {
       btn.classList.toggle('active', btn.dataset.sort === sortType);
@@ -183,6 +192,7 @@
 
   // --- Graveyard Toggle ---
   function toggleGraveyard() {
+    if (!data) return;
     isGraveyardMode = !isGraveyardMode;
     const sortBar = document.getElementById('sort-bar');
     cardGrid.classList.add('fade-out');
@@ -274,7 +284,8 @@
 
   function updateCardColors(design) {
     const map = design === 'retro' ? NEON_COLOR_MAP : CLASSIC_COLOR_MAP;
-    document.querySelectorAll('.card').forEach((card) => {
+    // 묘지 모드에서는 active 카드가 화면에 없으므로 보관해 둔 카드도 함께 바꾼다
+    new Set([...document.querySelectorAll('.card'), ...activeCards.values()]).forEach((card) => {
       const current = card.style.getPropertyValue('--card-accent').trim();
       const mapped = map[current];
       if (mapped) card.style.setProperty('--card-accent', mapped);
