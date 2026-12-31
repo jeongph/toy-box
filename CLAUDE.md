@@ -11,7 +11,7 @@
 - CSS3 (커스텀 프로퍼티, Grid, FLIP 애니메이션)
 - HTML5 (시맨틱 마크업)
 - 빌드 도구/패키지 매니저 없음 (zero-dependency)
-- 폰트: Fredoka (디스플레이)와 Nunito (본문)를 Google Fonts CDN에서 불러옴
+- 폰트: Google Fonts CDN에서 불러옴. 기본 디자인은 Fredoka (디스플레이)와 Nunito (본문), 레트로 디자인(`data-design="retro"`)은 Press Start 2P (디스플레이)와 VT323 (본문)
 
 ## 프로젝트 구조
 ```
@@ -19,7 +19,8 @@
 ├── styles.css          # 스타일, 테마(라이트/다크), 애니메이션
 ├── app.js              # 앱 로직 (데이터 로드, 카드 렌더링, 정렬, 테마)
 ├── projects.json       # 프로젝트 데이터 (active / graveyard)
-├── favicon.png         # 파비콘
+├── favicon.svg         # 파비콘 (SVG)
+├── favicon.png         # 파비콘 (PNG)
 ├── og-image.png        # OG 미리보기 이미지
 ├── CNAME               # 커스텀 도메인 설정
 └── .github/workflows/
